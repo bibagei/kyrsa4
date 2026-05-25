@@ -1,0 +1,15 @@
+# Сторонние библиотеки для проекта Kursovaya_H
+# Установка: pip install -r requirements.txt
+
+# Сбор системных данных (CPU, RAM, процессы)
+psutil
+
+# Работа с Windows API и WMI-запросами
+pywin32
+wmi
+
+# Построение графиков в реальном времени
+matplotlib
+
+# Работа с видеокартами NVIDIA через NVML
+nvidia-ml-py
